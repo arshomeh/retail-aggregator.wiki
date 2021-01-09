@@ -1,7 +1,7 @@
 ### Aggregation results
 After running the program The results are stored in MongoDB.  
 Initially, it creates the database Online_Retail and loads the dataset to the Retail collection.  
-After each aggregation, it stores the result in a new collection. The new collections are the following:
+After each aggregation, it stores the aggregated data in a new collection. The collections are the following:
 * _GroupByInvoice
 
 * _MostSoldProduct
