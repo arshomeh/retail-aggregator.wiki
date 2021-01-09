@@ -63,3 +63,4 @@
 # retailAggregator
 This is the main module. It converts the dataset to CSV then creates the database with the name **Online_Retail** and stores the dataset to the collection **Retail** using mongoConnector. Then it uses the sparkAggregator to perform the data manipulation.
 Afterward, it stores the aggregated data to MongoDB under the relevant collections and generates the charts.
+Before generating the figures it asks for verification, so you'll need to interact with the program.
