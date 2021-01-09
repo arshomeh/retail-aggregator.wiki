@@ -21,6 +21,35 @@
 >Note: The `InsertOne()` function is used to store the data in a prettier way.
 
 # sparkAggregator
+`def __init__(self, Load=True):`
+* Initializes connection configurations to MongoDB and load the data from MongoDB to spark data frame. Or creates an empty list based on the `Load` parameter (for testing purposes).
+
+`def Division(self, Quantity=None, UnitPrice=None):`
+* Calculates the division of the columns UnitPrice over Quantity.
+
+`def Multiplication(self, Quantity=None, UnitPrice=None):`
+* Calculates the multiplication of the columns UnitPrice and Quantity.
+
+`def GroupByInvoice(self):`
+* Returns the total transaction numbers for each invoice.
+
+`def MostSoldProduct(self):`
+* Returns the StockCode and the total Sold Amount of the most sold product. Here we take the abs value of the Quantity. Because the negative Quantity means refound and not return.
+
+`def TheCustomerWhoSpendMost(self):`
+* Returns the CustomerID and the Total Expenses of the customer who spends the most money. Here we take the given value of the Quantity to compute the expenses with the refound.
+
+`def ProductsDistributionPerCountries(self):`
+* Returns the StockCode and the Sold Amount of each product for each country. Again we take the abs value for the Quantity.
+
+`def AvgUnitPrice(self):`
+* Return the average unit price. Here we have to remove the duplicated produces and then compute the avg unit price.
+
+`def PriceDistribution(self):`
+* Return the Sold Amount of the products for each Unit Price.
+
+`def PriceQuantityRatioPerInvoiceNo(self):`
+* Return the price over quantity ratio for each Unit Price per Invoice
 
 # charts
 `def PlotPriceDistribution(df=None, path=None):`
@@ -29,7 +58,7 @@
 `def PlotProductsDistributionPerCountries(df=None, path=None):`
 * Takes the Pandas DataFrame and creates the products distribution chart for each country. And stores the charts under the `path` directory.
 
->Note: In `PlotProductsDistributionPerCountries()` function I used a static size for the figure dimensions. As a result in some charts, the labels are overlapped. It could be fixed by splitting the data, as in the `PlotPriceDistribution()`, but this would create too many charts.
+>Note: In `PlotProductsDistributionPerCountries()` function I used a static size for the figure dimensions. As a result in some charts, the labels are overlapped. It could be fixed by splitting the data, as in the `PlotPriceDistribution()`, but this would create too many charts. Or making the figure dimensions dynamic based on the data size, but in this case, at least my machine was not able to render the figures.
 
 # retailAggregator
 This is the main module. It converts the dataset to CSV then creates the database with the name **Online_Retail** and stores the dataset to the collection **Retail** using mongoConnector. Then it uses the sparkAggregator to perform the data manipulation.
