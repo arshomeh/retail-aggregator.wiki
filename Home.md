@@ -19,7 +19,7 @@ The main module _retailAggregator.py_.
 The class modules _mongoConnector.py, sparkAggregator.py, converter.py_.  
 And the function module _charts.py_.
 
-The initial dataset has the following structure:
+The initial dataset `Online Retail.xlsx` is located under the `resources/` directory and has the following structure:
 | InvoiceNo | StockCode |           Description            | Quantity |  InvoiceDate | UnitPrice | CustomerID |   Country     |
 |-----------|-----------|----------------------------------|----------|--------------|-----------|------------|---------------|
 |     536365|85123A     |WHITE HANGING HEART T-LIGHT HOLDER|         6| 2/1/2010 8:26|       2.55|       17850| United Kingdom|
