@@ -47,7 +47,7 @@ Before generating the figures it asks for verification, so you'll need to intera
 * Returns the CustomerID and the Total Expenses of the customer who spends the most money. Here we take the given value of the Quantity to compute the expenses with the refound.
 
 `def ProductsDistributionPerCountries(self):`
-* Returns the StockCode and the Sold Amount of each product for each country. Again we take the abs value for the Quantity.
+* Returns the StockCode and the Sold Amount of each product for each of the available countries. Again we take the abs value for the Quantity.
 
 `def AvgUnitPrice(self):`
 * Return the average unit price. Here we have to remove the duplicated produces and then compute the avg unit price.
