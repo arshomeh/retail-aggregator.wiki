@@ -1,3 +1,8 @@
+# retailAggregator
+This is the main module. It converts the dataset to CSV then creates the database with the name **Online_Retail** and stores the dataset to the collection **Retail** using mongoConnector. Then it uses the sparkAggregator to perform the data manipulation.
+Afterward, it stores the aggregated data to MongoDB under the relevant collections and generates the charts.
+Before generating the figures it asks for verification, so you'll need to interact with the program.
+
 # converter
 `def __init__(self, filePath=None):`  
 * Takes the path to the .xlsx file and creates the path to .csv under the same directory as the initial file.
@@ -59,8 +64,3 @@
 * Takes the Pandas DataFrame and creates the products distribution chart for each country. And stores the charts under the `path` directory as JPG files.
 
 >Note: In `PlotProductsDistributionPerCountries()` function I used a static size for the figure dimensions. As a result in some charts, the labels are overlapped. It could be fixed by splitting the data, as in the `PlotPriceDistribution()`, but this would create too many charts. Or making the figure dimensions dynamic based on the data size, but in this case, at least my machine was not able to render the figures.
-
-# retailAggregator
-This is the main module. It converts the dataset to CSV then creates the database with the name **Online_Retail** and stores the dataset to the collection **Retail** using mongoConnector. Then it uses the sparkAggregator to perform the data manipulation.
-Afterward, it stores the aggregated data to MongoDB under the relevant collections and generates the charts.
-Before generating the figures it asks for verification, so you'll need to interact with the program.
