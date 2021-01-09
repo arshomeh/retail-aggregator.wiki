@@ -1,4 +1,4 @@
-All the modules' functions (except the main module retailAggregator.py) are covered by pytest. 
+All the modules' functionalities (except the main module retailAggregator.py) are covered by pytest. 
 The test files are located under the directory `test/`. The tests are basic and covering both success and failure cases.
 Inside the directory, `test/files/` are various files that are used to perform the tests.
 
