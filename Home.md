@@ -19,6 +19,13 @@ The main module _retailAggregator.py_.
 The class modules _mongoConnector.py, sparkAggregator.py, converter.py_.  
 And the function module _charts.py_.
 
+The initial dataset has the following structure:
+| InvoiceNo | StockCode |           Description            | Quantity |  InvoiceDate | UnitPrice | CustomerID |   Country     |
+|-----------|-----------|----------------------------------|----------|--------------|-----------|------------|---------------|
+|     536365|85123A     |WHITE HANGING HEART T-LIGHT HOLDER|         6| 2/1/2010 8:26|       2.55|       17850| United Kingdom|
+|     536365|71053      |WHITE METAL LANTERN               |         6|12/1/2010 8:26|       3.39|       17850| United Kingdom|
+|     536365|84406B     |CREAM CUPID HEARTS COAT HANGER    |         8|12/1/2010 8:26|       2.75|       17850| United Kingdom|
+
 ### Results
 
 The results are stored in MongoDB and the charts are exported to a dedicated directory.
