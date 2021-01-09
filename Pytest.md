@@ -1,5 +1,7 @@
-All the modules' functions (except the main module retailAggregator.py) are covered by pytest.  
-The tests are basic and covering both success and failure cases.
+All the modules' functions (except the main module retailAggregator.py) are covered by pytest. 
+The test files are located under the directory `test/`. The tests are basic and covering both success and failure cases.
+Inside the directory, `test/files/` are various files that are used to perform the tests.
+
 >Note: The tests for mongoConnector are using the mongomock package.
 
 To run the tests for each module individually use the command `python -m pytest --cov <module name> test_<module name>.py`.  
@@ -14,5 +16,6 @@ Name                           Stmts   Miss  Cover
 /app/src/retailAggregator.py      36     36     0%
 /app/src/sparkAggregator.py       72      5    93%
 --------------------------------------------------
-
 ```
+
+>Note: The only meaningful test for charts that I could think of are the once that check if the JPG files are generated.
