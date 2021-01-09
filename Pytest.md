@@ -13,8 +13,8 @@ Name                           Stmts   Miss  Cover
 /app/src/charts.py                46      5    89%
 /app/src/converter.py             21      0   100%
 /app/src/mongoConnector.py        50      1    98%
-/app/src/retailAggregator.py      36     36     0%
-/app/src/sparkAggregator.py       72      5    93%
+/app/src/retailAggregator.py      39     39     0%
+/app/src/sparkAggregator.py       79      5    94%
 --------------------------------------------------
 ```
 
