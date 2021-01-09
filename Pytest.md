@@ -1,5 +1,5 @@
 All the modules' functionalities (except the main module retailAggregator.py) are covered by pytest. 
-The test files are located under the directory `test/`. The tests are basic and covering both success and failure cases.
+The python test files are located under the directory `test/`. The tests are basic and covering both success and failure cases.
 Inside the directory, `test/files/` are various files that are used to perform the tests.
 
 >Note: The tests for mongoConnector are using the mongomock package.
