@@ -26,6 +26,6 @@ The initial dataset `Online Retail.xlsx` is located under the `resources/` direc
 |     536365|71053      |WHITE METAL LANTERN               |         6|12/1/2010 8:26|       3.39|       17850| United Kingdom|
 |     536365|84406B     |CREAM CUPID HEARTS COAT HANGER    |         8|12/1/2010 8:26|       2.75|       17850| United Kingdom|
 
-### Results
+## Results
 
 The results are stored in MongoDB and the charts are exported to a dedicated directory.
