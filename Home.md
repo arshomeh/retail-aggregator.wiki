@@ -14,7 +14,7 @@ The Current functionalities are the following:
 
 ## Files
 
-The program consists of five modules which are located under the `>src/` directory.  
+The program consists of five modules which are located under the `src/` directory.  
 The main module _retailAggregator.py_.  
 The class modules _mongoConnector.py, sparkAggregator.py, converter.py_.  
 And the function module _charts.py_.
