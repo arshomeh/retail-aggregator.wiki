@@ -53,10 +53,10 @@
 
 # charts
 `def PlotPriceDistribution(df=None, path=None):`
-* Takes the Pandas DataFrame and creates the price distribution charts. Since the data is too large it creates chars per 100 data. And stores the charts under the `path` directory.
+* Takes the Pandas DataFrame and creates the price distribution charts. Since the data is too large it creates chars per 100 data. And stores the charts under the `path` directory as JPG files.
 
 `def PlotProductsDistributionPerCountries(df=None, path=None):`
-* Takes the Pandas DataFrame and creates the products distribution chart for each country. And stores the charts under the `path` directory.
+* Takes the Pandas DataFrame and creates the products distribution chart for each country. And stores the charts under the `path` directory as JPG files.
 
 >Note: In `PlotProductsDistributionPerCountries()` function I used a static size for the figure dimensions. As a result in some charts, the labels are overlapped. It could be fixed by splitting the data, as in the `PlotPriceDistribution()`, but this would create too many charts. Or making the figure dimensions dynamic based on the data size, but in this case, at least my machine was not able to render the figures.
 
